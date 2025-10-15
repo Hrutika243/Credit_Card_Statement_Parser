@@ -1,0 +1,13 @@
+# PDF text extraction
+PyPDF2==3.0.1
+
+# Data manipulation and CSV export
+pandas==2.2.3
+
+# Optional (dependency for pandas)
+numpy==1.26.4
+
+------------------------------------------------------------
+  To install all dependencies:
+   pip install -r requirements.txt
+------------------------------------------------------------
