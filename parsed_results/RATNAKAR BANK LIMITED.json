@@ -1,0 +1,32 @@
+{
+    "Payment Due Date": "22",
+    "Total Amount Due": "15,789.00",
+    "Minimum Amount Due": "800.00",
+    "Transactions": [
+        {
+            "Date": "13-10-2024",
+            "Description": "Shoprite Mall",
+            "Amount": "4,567.00"
+        },
+        {
+            "Date": "19-10-2024",
+            "Description": "PhonePe Recharge",
+            "Amount": "1,000.00"
+        },
+        {
+            "Date": "23-10-2024",
+            "Description": "Bajaj Finserv EMI",
+            "Amount": "3,245.00"
+        },
+        {
+            "Date": "27-10-2024",
+            "Description": "PayTM Payments",
+            "Amount": "2,987.00"
+        },
+        {
+            "Date": "31-10-2024",
+            "Description": "Online Shopping",
+            "Amount": "3,990.00"
+        }
+    ]
+}

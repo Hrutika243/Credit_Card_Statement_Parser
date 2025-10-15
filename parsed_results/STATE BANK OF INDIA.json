@@ -1,0 +1,28 @@
+{
+    "Card Number": "XXXX XXXX XXXX 5678",
+    "Payment Due Date": "15",
+    "Total Amount Due": "45,678.90",
+    "Minimum Amount Due": "2,000.00",
+    "Transactions": [
+        {
+            "Date": "15-10-2024",
+            "Description": "Amazon India",
+            "Amount": "2,499.00"
+        },
+        {
+            "Date": "18-10-2024",
+            "Description": "Swiggy Food Order",
+            "Amount": "850.00"
+        },
+        {
+            "Date": "22-10-2024",
+            "Description": "HP Petrol Pump",
+            "Amount": "2,000.00"
+        },
+        {
+            "Date": "25-10-2024",
+            "Description": "Big Bazaar",
+            "Amount": "5,670.00"
+        }
+    ]
+}
